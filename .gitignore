@@ -1,0 +1,16 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.log
+*.iml
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+.env
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfplan
