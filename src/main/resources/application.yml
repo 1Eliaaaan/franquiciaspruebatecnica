@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: franchise-api
+
+  r2dbc:
+    url: r2dbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:franchise_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.franchise.api: DEBUG
